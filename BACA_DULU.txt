@@ -1,0 +1,22 @@
+ARENA RAKET - CARA PASANG (XAMPP)
+
+1. Ekstrak zip ini ke C:\xampp\htdocs\  (hasilnya folder C:\xampp\htdocs\ARENA-RAKET).
+2. Buka XAMPP Control Panel, Start Apache dan MySQL.
+3. Buka http://localhost/phpmyadmin  -> tab "Impor" -> pilih berkas:
+      database\1_DATABASE_BARU_hapus_dan_buat_ulang.sql   -> klik "Kirim".
+   (Ini menghapus database arena_raket lama dan membuat yang baru, lengkap dengan data contoh.)
+   Jika ingin MEMPERTAHANKAN data lama, impor database\2_UPGRADE_tanpa_hapus_data.sql saja.
+4. Buka http://localhost/ARENA-RAKET/
+
+Akun demo (database baru):
+   Admin     admin@arena.test     / Admin123!
+   Manager   manager@arena.test   / Manager123!
+   Pengguna  pengguna@arena.test  / Pengguna123!
+Ganti atau hapus akun demo sebelum web dibuka untuk umum.
+
+Catatan:
+ - Impor berkas .sql (bukan .zip) ke phpMyAdmin.
+ - MySQL XAMPP bawaan (user root, tanpa kata sandi) langsung bisa dipakai.
+   Jika berbeda, salin arena_config.local.php.contoh menjadi arena_config.local.php lalu isi.
+ - Folder arena_uploads harus bisa ditulis (untuk bukti pembayaran).
+ - Hosting online: lihat README.md.
