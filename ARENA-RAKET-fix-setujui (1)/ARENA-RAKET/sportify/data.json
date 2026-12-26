@@ -1,0 +1,23 @@
+{
+  "courts": [
+    { "id": "court-002", "name": "Lapangan Badminton 01", "sport": "Badminton", "location": "Indoor · Gedung B", "facilities": "Lantai vinyl, tribun, ruang ganti", "price": 50000, "status": "Tersedia" },
+    { "id": "court-004", "name": "Lapangan Tenis 01", "sport": "Tenis Lapangan", "location": "Outdoor · Area Utara", "facilities": "Hard court, net standar, lampu", "price": 100000, "status": "Tersedia" },
+    { "id": "court-008", "name": "Lapangan Tenis Meja 01", "sport": "Tenis Meja", "location": "Indoor · Gedung B", "facilities": "Meja profesional, net, paddle", "price": 35000, "status": "Tersedia" },
+    { "id": "court-006", "name": "Lapangan Padel 01", "sport": "Padel", "location": "Outdoor · Area Selatan", "facilities": "Kaca panoramik, rumput sintetis", "price": 200000, "status": "Tersedia" },
+    { "id": "court-009", "name": "Lapangan Pickleball 01", "sport": "Pickleball", "location": "Indoor · Gedung C", "facilities": "Lantai vinyl, net portabel, paddle", "price": 75000, "status": "Tersedia" }
+  ],
+  "reservations": [
+    {
+      "id": "RSV-261213-01", "name": "Andi Pratama", "whatsapp": "081234567890", "courtId": "court-002",
+      "date": "2026-12-13", "time": "09:00", "duration": 1, "players": 4,
+      "total": 50000, "method": "Transfer Bank", "status": "Disetujui", "paymentStatus": "Berhasil",
+      "notes": "Latihan doubles"
+    },
+    {
+      "id": "RSV-261212-04", "name": "Dewi Lestari", "whatsapp": "081277665544", "courtId": "court-004",
+      "date": "2026-12-12", "time": "15:00", "duration": 2, "players": 2,
+      "total": 200000, "method": "Transfer Bank", "status": "Selesai", "paymentStatus": "Berhasil",
+      "notes": "Sesi latihan"
+    }
+  ]
+}
