@@ -1,0 +1,9 @@
+<?php
+// Salin menjadi arena_config.local.php lalu isi sesuai data MySQL dari hosting Anda.
+return [
+    'host' => 'sqlXXX.infinityfree.com',
+    'port' => '3306',
+    'name' => 'if0_00000000_arena',
+    'user' => 'if0_00000000',
+    'password' => 'KATA_SANDI_DATABASE',
+];

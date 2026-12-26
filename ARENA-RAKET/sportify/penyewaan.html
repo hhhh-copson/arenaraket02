@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f6">
+  <meta name="description" content="Masuk ke dashboard ARENA RAKET untuk mengelola reservasi lapangan.">
+  <title>Masuk — ARENA RAKET</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="login.css?v=20261225-2">
+</head>
+<body>
+  <main class="login-layout">
+    <section class="welcome-panel" aria-label="Tentang ARENA RAKET">
+      <a class="brand" href="penyewaan.html" aria-label="ARENA RAKET">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 13.2 9.2 4l3.1 5.2L9.1 16H4Zm7.6 6.8 4.7-8.3 3.7 6.2-1.2 2.1h-7.2Zm5.3-16h2.3L23 12l-2.2 3.8-3.8-6.4L14.9 6l2-2Z"/></svg>
+        </span>
+        <span><strong>ARENA RAKET</strong><small>SPORTS CENTER</small></span>
+      </a>
+      <div class="welcome-copy">
+        <span class="welcome-tag"><i></i> BOOK YOUR NEXT GAME</span>
+        <h1>Permainan seru<br>dimulai <em>di sini.</em></h1>
+        <p>Kelola reservasi, jadwal, dan fasilitas olahraga raket dalam satu tempat.</p>
+        <div class="sport-pills" aria-label="Jenis olahraga">
+          <span>Badminton</span><span>Tenis Lapangan</span><span>Padel</span><span>Pickleball</span>
+        </div>
+      </div>
+      <div class="court-art" aria-hidden="true">
+        <div class="court-lines"><span></span><span></span><span></span></div>
+        <div class="court-ball">✳</div>
+        <div class="court-caption"><span>ARENA RAKET</span><small>YOUR GAME, YOUR ARENA.</small></div>
+      </div>
+      <p class="welcome-footer">© <span id="year"></span> ARENA RAKET. Semua hak dilindungi.</p>
+    </section>
+
+    <section class="form-panel" aria-labelledby="loginTitle">
+      <div class="form-top">
+        <span class="mobile-brand">ARENA RAKET <i>•</i> SPORTS CENTER</span>
+        <span class="secure-label"><span>✓</span> MULTI-ROLE LOGIN</span>
+      </div>
+      <div class="login-card">
+        <div class="login-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 9a7 7 0 0 1 14 0"/></svg>
+        </div>
+        <p class="eyebrow" id="formEyebrow">SELAMAT DATANG KEMBALI</p>
+        <h2 id="loginTitle">Masuk ke akun Anda</h2>
+        <p class="form-description" id="formDescription">Masukkan email dan kata sandi untuk melanjutkan ke dashboard.</p>
+
+        <div class="session-box" id="sessionBox" hidden>
+          <p id="sessionText"></p>
+          <a class="submit-button" id="continueButton">Lanjut ke Dashboard <span>→</span></a>
+          <button class="mode-link" id="switchAccount" type="button">Keluar &amp; ganti akun</button>
+        </div>
+
+        <form id="loginForm">
+          <label class="field-label" for="email">Email atau username</label>
+          <div class="input-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <input id="email" name="identifier" type="text" placeholder="nama@email.com atau username" autocomplete="username" maxlength="190" required>
+          </div>
+
+          <div class="password-label">
+            <label class="field-label" for="password">Kata sandi</label>
+            <a href="mailto:bantuan@arenaraket.id?subject=Bantuan%20akses%20ARENA%20RAKET">Lupa kata sandi?</a>
+          </div>
+          <div class="input-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 5v2"/></svg>
+            <input id="password" name="password" type="password" placeholder="Masukkan kata sandi" autocomplete="current-password" maxlength="72" required>
+            <button class="reveal-button" id="togglePassword" type="button" aria-label="Tampilkan kata sandi">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+
+          <label class="remember-row"><input id="rememberEmail" type="checkbox"><span>Ingat Saya</span></label>
+          <button class="submit-button" id="submitButton" type="submit">Masuk ke Dashboard <span>→</span></button>
+          <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+
+        <form id="registerForm" hidden>
+          <label class="field-label" for="registerName">Nama lengkap</label>
+          <div class="input-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+            <input id="registerName" name="name" type="text" placeholder="Nama Anda" autocomplete="name" maxlength="100" required>
+          </div>
+
+          <label class="field-label" for="registerUsername">Username</label>
+          <div class="input-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+            <input id="registerUsername" name="username" type="text" placeholder="username (3–40 karakter)" autocomplete="username" minlength="3" maxlength="40" pattern="[A-Za-z0-9_.\-]+" required>
+          </div>
+
+          <label class="field-label" for="registerEmail">Email</label>
+          <div class="input-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <input id="registerEmail" name="email" type="email" placeholder="nama@email.com" autocomplete="email" required>
+          </div>
+
+          <label class="field-label" for="registerPhone">Nomor HP</label>
+          <div class="input-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm3 15h4"/></svg>
+            <input id="registerPhone" name="phone" type="tel" placeholder="08xxxxxxxxxx" autocomplete="tel" minlength="8" maxlength="20" pattern="(?:[0-9+]|&#92;x28|&#92;x29|&#92;x2E|&#92;x20|&#92;x2D){8,20}" required>
+          </div>
+
+          <label class="field-label" for="registerPassword">Kata sandi</label>
+          <div class="input-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 5v2"/></svg>
+            <input id="registerPassword" name="password" type="password" placeholder="Minimal 8 karakter" autocomplete="new-password" minlength="8" maxlength="72" required>
+          </div>
+
+          <label class="field-label" for="confirmPassword">Ulangi kata sandi</label>
+          <div class="input-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 5v2"/></svg>
+            <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Ulangi kata sandi" autocomplete="new-password" minlength="8" maxlength="72" required>
+          </div>
+
+          <button class="submit-button" id="registerButton" type="submit">Daftar Sekarang <span>→</span></button>
+          <p class="form-message" id="registerMessage" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="mode-switch" id="loginModeSwitch">Belum punya akun? <button class="mode-link" id="showRegister" type="button">Buat akun</button></p>
+        <p class="mode-switch" id="registerModeSwitch" hidden>Sudah punya akun? <button class="mode-link" id="showLogin" type="button">Masuk</button></p>
+
+        <div class="demo-note"><span>i</span><p><strong>Role ditetapkan otomatis dari akun Anda.</strong> Registrasi publik membuat akun Pengguna. Akun Admin dan Manager dibuat oleh Admin.</p></div>
+      </div>
+      <p class="form-footer">Butuh bantuan? <a href="mailto:bantuan@arenaraket.id">Hubungi administrator</a></p>
+    </section>
+  </main>
+  <script src="login.js?v=20261225"></script>
+</body>
+</html>
